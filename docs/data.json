@@ -1,0 +1,104 @@
+{
+  "timeline": [
+    {
+      "id": 1,
+      "year": "2025.12-2026.1",
+      "type": "work",
+      "title": "得物-AI导购产品",
+      "description": "跟进对话式AI导购助手建设，在“浏览-了解-收藏-下单”购买链路中by场域、用户、商品三个维度满足用户购买需求，参与实习期间实现GMV转化近2%",
+      "side": "left"
+    },
+    {
+      "id": 3,
+      "year": "2024-2027",
+      "type": "education",
+      "title": "硕士-语言数据科学与应用",
+      "description": "上海外国语大学 语言科学研究院",
+      "side": "right"
+    },
+    {
+      "id": 4,
+      "year": "2024-2027",
+      "type": "project",
+      "title": "多模态教师语料库建设",
+      "description": "国家社会科学基金项目；\n复现3个开源机器识别程序，自主设计代码完成人体头部、面部、躯体、手势的数据标注与分析，参与国内高水平学术会议1次",
+      "side": "left"
+    },
+    {
+      "id": 2,
+      "year": "2020-2024",
+      "type": "education",
+      "title": "本科-英语语言文学",
+      "description": "四川外国语大学 英语学院",
+      "side": "right"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "url": "static/uploads/20260204153613_20251211-DSC00314.jpg",
+      "caption": "“到码头整点人类”"
+    },
+    {
+      "id": 3,
+      "url": "static/uploads/20260204153722_20260202-_20260202234404_208_5.jpg",
+      "caption": "“我以为这个garnish是红烧肉”"
+    },
+    {
+      "id": 4,
+      "url": "static/uploads/20260204153925_20260131-DSC00542.jpg",
+      "caption": "钟山风雨起苍黄"
+    },
+    {
+      "id": 5,
+      "url": "static/uploads/20260204164113_20260130-DSC00504--.jpg",
+      "caption": "“到此莫愁”"
+    },
+    {
+      "id": 6,
+      "url": "static/uploads/20260204164126_20260201-DSC00587.jpg",
+      "caption": "好想回到在树上荡来荡去，跟长颈鹿做朋友时候"
+    },
+    {
+      "id": 7,
+      "url": "static/uploads/20260204164224_IMG_4621.JPG",
+      "caption": "This is Dalifornia"
+    },
+    {
+      "id": 8,
+      "url": "static/uploads/20260204164322_IMG_5041.JPG",
+      "caption": "苍山亭"
+    },
+    {
+      "id": 9,
+      "url": "static/uploads/20260204164421_IMG_2694.JPG",
+      "caption": "神鸟 求庇护"
+    }
+  ],
+  "wechat": [
+    {
+      "id": 2,
+      "title": "“向前看，别回头”｜我的年度九图",
+      "summary": "2024年度总结",
+      "date": "2024.12",
+      "url": "https://mp.weixin.qq.com/s/XfrThjfkziHYgM1j6_aBCA",
+      "cover_image": "static/uploads/20260204154701_20251209-DSC00278.jpg"
+    },
+    {
+      "id": 3,
+      "title": "我的大理旅行：自由、随机和生命的韧性",
+      "summary": "后来我才记起，为什么“想去大理”成为我的心心念念。",
+      "date": "2024.06",
+      "url": "https://mp.weixin.qq.com/s/aWLrFWJJdaGR15AvNqo4eg",
+      "cover_image": "static/uploads/20260204164540_IMG_4547.JPG"
+    },
+    {
+      "id": 4,
+      "title": "西安丨物华天宝",
+      "summary": "关于文化的认知与推理，还需“人”的不断投入。",
+      "date": "2023.08",
+      "url": "https://mp.weixin.qq.com/s/iDUiUDxrVeTk0PTp2zNJbA",
+      "cover_image": "static/uploads/20260204164720_IMG_2495.JPG"
+    }
+  ]
+}
